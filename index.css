@@ -1,0 +1,701 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#3e4536;
+}
+#over{
+    width:100%;
+}
+#menu-toggle{
+    display: none;
+}
+.wellness1{
+    display: none;
+}
+#nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:#3e4536;
+}
+
+#nav h3{
+    color:white;
+}
+
+#navbar{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+#navbar a{
+    text-decoration:none;
+    color:white;
+}
+
+#menu-btn{
+    display:none;
+    color:white;
+    font-size:28px;
+    cursor:pointer;
+}
+#nav{
+    height:20vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 50px;
+}
+
+#fontfamily{
+    width:15%;
+    color:#c9c6c6;
+    display:flex;
+    gap:20px;
+    font-size:18px;
+}
+
+#wellness{
+    width:55%;
+    text-align:center;
+    color:#c9c6c6;
+}
+
+#wellness h3{
+    margin-bottom:20px;
+    letter-spacing:3px;
+}
+
+#navbar{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    list-style:none;
+}
+
+#navbar a{
+    text-decoration:none;
+    color:#c9c6c6;
+    transition:.3s;
+}
+
+#navbar a:hover{
+    color:white;
+}
+
+#login{
+    width:20%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    color:#c9c6c6;
+}
+
+#login button{
+    padding:10px 20px;
+    border:none;
+    cursor:pointer;
+    background:#c9c6c6;
+    color:#3e4536;
+    transition:.3s;
+}
+
+#login button:hover{
+    background:white;
+}
+
+#header{
+    height:40vh;
+    width:100%;
+    color:#c9c6c6;
+    text-align:center;
+    padding-top:50px;
+}
+
+#mindful h6{
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+#mindful h1{
+    font-size:60px;
+    line-height:1.3;
+}
+
+
+#imgdiv{
+    width:100%;
+    height:80vh;
+}
+
+#imgdiv img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+
+#work{
+    text-align:center;
+    color:#c9c6c6;
+    padding:80px 0 40px;
+}
+
+#work h2{
+    font-size:40px;
+}
+
+#cocl{
+    width:100%;
+    display:flex;
+    justify-content:space-evenly;
+    padding-bottom:80px;
+}
+
+.card{
+    width:25%;
+    color:#c9c6c6;
+    text-align:center;
+}
+
+.card p{
+    margin:20px 0;
+    line-height:1.8;
+}
+
+.card button{
+    padding:12px 25px;
+    cursor:pointer;
+}
+
+/* .card{
+    opacity:0;
+    transform:translateY(50px);
+} */
+
+#nutrition{
+    width:100%;
+    color:#c9c6c6;
+    padding:60px 0;
+}
+
+.line{
+    width:100%;
+    border-top:2px solid #c9c6c6;
+    margin-bottom:50px;
+}
+
+#nutritiondiv{
+    display:flex;
+    justify-content:space-around;
+    align-items:flex-start;
+    padding:0 5%;
+}
+
+#nutrition1{
+    width:40%;
+}
+
+#nutrition1 h2{
+    font-size:40px;
+    margin-bottom:30px;
+}
+
+#nutrition1 img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+    transition:0.5s;
+}
+
+#improve{
+    width:45%;
+}
+
+#improve h2{
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+#improve1{
+    display:flex;
+    gap:40px;
+}
+
+.info-box{
+    width:50%;
+}
+
+.info-box h3{
+    margin-bottom:20px;
+}
+
+.info-box p{
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.info-box a{
+    color:#c9c6c6;
+    text-decoration:none;
+    border-bottom:1px solid #c9c6c6;
+}
+
+.info-box{
+    /* opacity:0; */
+    transform:translateY(50px);
+    transition:0.8s;
+}
+
+#line,
+.line{
+    width:100%;
+    border-top:1px solid #c9c6c6;
+}
+
+#wellness-coaching{
+    width:100%;
+    padding:80px 0;
+    color:#c9c6c6;
+}
+
+.coach-container{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    gap:60px;
+}
+
+.coach-left{
+    width:40%;
+}
+
+.coach-left img{
+    width:100%;
+    margin-top:30px;
+}
+
+.coach-right{
+    width:50%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.coach-right h2{
+    font-size:40px;
+    margin-bottom:30px;
+}
+
+.coach-right p{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.coach-right button{
+    width:220px;
+    padding:15px;
+    border:none;
+    cursor:pointer;
+}
+
+#recipes{
+    width:100%;
+    padding:80px 0;
+    color:#c9c6c6;
+}
+
+#recipes h2{
+    margin-left:5%;
+    margin-bottom:40px;
+}
+
+.recipe-gallery{
+    width:90%;
+    margin:auto;
+    display:flex;
+    gap:15px;
+}
+
+.recipe-gallery img{
+    width:20%;
+    height:350px;
+    object-fit:cover;
+    transition:0.5s;
+    cursor:pointer;
+}
+
+.recipe-gallery img:hover{
+    transform:scale(1.05);
+}
+
+#newsletter{
+    width:100%;
+    padding:100px 0;
+    text-align:center;
+    background:#c9c6c6;
+    color:#3e4536;
+}
+
+#newsletter h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+#newsletter p{
+    margin-bottom:30px;
+}
+
+.newsletter-box{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+.newsletter-box input{
+    width:300px;
+    padding:15px;
+    border:none;
+    outline:none;
+}
+
+.newsletter-box button{
+    padding:15px 25px;
+    border:none;
+    cursor:pointer;
+    background:#3e4536;
+    color:white;
+}
+
+#footer{
+    width:100%;
+    padding:50px 0;
+    text-align:center;
+    color:#c9c6c6;
+}
+
+.footer-links{
+    margin:20px 0;
+}
+
+.footer-links a{
+    text-decoration:none;
+    color:#c9c6c6;
+    margin:0 15px;
+}
+
+.footer-icons{
+    font-size:22px;
+    margin:20px 0;
+}
+
+.footer-icons i{
+    margin:0 10px;
+    cursor:pointer;
+}
+
+#footer p{
+    margin-top:20px;
+}
+#navbar.active{
+    display:flex;
+}
+#wellness1{
+    display:none;
+}
+#menu-btn{
+    display:none;
+}
+/* MOBILE */
+@media(max-width:572px){
+#wellness{
+    display:none;
+}
+#menu-btn{
+    display:block;
+}    
+#fontfamily{
+    display: none;
+}
+nav{
+        display: none;
+    }
+
+#wellness1{
+        display: block;
+        position: relative;
+        margin-left: auto;
+        color:white;
+        margin-top: -20%;;
+    }
+
+    .menu{
+        font-size: 30px;
+        cursor: pointer;
+        display: inline-block;
+    }
+
+#navbar1{
+        display: none;
+        list-style: none;
+        position: absolute;
+        top: 40px;
+        right: 0;   /* right side dropdown */
+        width: 220px;
+        padding: 10px;
+        color:white;
+        background-color: #6a785b;
+    }
+
+    #navbar1 li{
+        padding: 10px 0;
+    }
+
+    #navbar1 li a{
+        text-decoration: none;
+        color: black;
+    }
+
+  /*  MAGIC (checkbox checked → show menu) */
+  #menu-toggle:checked + .menu + #navbar1 {
+    display: block;
+  }
+#login{
+        display:none;
+    }
+
+
+    #wellness1{
+        width:100%;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+    }
+    #mindful{
+        text-align:center;
+        padding:60px 20px;
+    }
+
+    #mindful h1{
+        font-size:38px;
+        line-height:1.3;
+    }
+
+    #mindful h6{
+        font-size:15px;
+    }
+
+    #imgdiv img{
+        width:100%;
+        height:auto;
+        object-fit:cover;
+    }
+}
+@media (max-width: 768px){
+#wellness{
+    display:none;
+}
+#menu-btn{
+    display:block;
+}    
+#fontfamily{
+    display: none;
+}
+nav{
+        display: none;
+    }
+
+#wellness1{
+        display: block;
+        position: relative;
+        margin-left: auto;
+        color:white;
+        margin-top:-15%;
+    }
+
+.menu{
+        margin-left:90%;
+        margin-top: -5%;
+        font-size: 30px;
+        cursor: pointer;
+        display: inline-block;
+    }
+
+#navbar1{
+        display: none;
+        list-style: none;
+        position: absolute;
+        top: 40px;
+        right:0px;   /* right side dropdown */
+        width: 220px;
+        padding: 10px;
+        color:white;
+        background-color: #6a785b;
+    }
+
+    #navbar1 li{
+        padding: 10px 0;
+    }
+
+    #navbar1 li a{
+        text-decoration: none;
+        color: black;
+    }
+
+  /*  MAGIC (checkbox checked → show menu) */
+  #menu-toggle:checked + .menu + #navbar1 {
+    display: block;
+  }
+    #login{
+        display:none;
+    }
+
+    #mindful{
+        padding: 20px;
+    }
+
+    #mindful h1{
+        font-size: 32px;
+        line-height: 1.3;
+    }
+
+    #mindful h6{
+        font-size: 16px;
+    }
+
+    #imgdiv img{
+        width: 100%;
+        height: auto;
+    }
+
+    #cocl{
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .card{
+        width: 90%;
+    }
+
+    #nutrition1 img,
+    .coach-left img{
+        width: 100%;
+        height: auto;
+    }
+
+    #improve1{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .info-box{
+        width: 100%;
+    }
+
+    .recipe-gallery{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 15px;
+    }
+
+    .recipe-gallery img{
+        width: 100%;
+    }
+
+    .newsletter-box{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .newsletter-box input,
+    .newsletter-box button{
+        width: 100%;
+    }
+
+    #footer{
+        text-align: center;
+    }
+
+    .footer-links{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+}
+@media (max-width: 992px){
+
+    #nav{
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    #navbar{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #login{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #mindful h1{
+        font-size: 45px;
+        text-align: center;
+    }
+
+    #mindful h6{
+        text-align: center;
+    }
+
+    #cocl{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .card{
+        width: 300px;
+    }
+
+    #nutritiondiv{
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    #nutrition1{
+        width: 100%;
+    }
+
+    #improve{
+        width: 100%;
+    }
+
+    .coach-container{
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .coach-left,
+    .coach-right{
+        width: 100%;
+    }
+
+    .recipe-gallery{
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+}
